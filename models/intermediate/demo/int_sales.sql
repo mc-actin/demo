@@ -58,8 +58,9 @@ final as (
     from sales_plan
     left join customers
         on sales_plan.delivered_customer_id = customers.customer_id
+    where sales_plan.scenario = 'Actual'
 
 )
 
 select * from final
-where scenario = 'Actual'
+
